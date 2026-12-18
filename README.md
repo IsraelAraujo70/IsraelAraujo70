@@ -40,9 +40,9 @@ Native macOS voice-driven agentic web browser built in Rust/Metal/WKWebView (44k
 
 ### [Anabasis](https://github.com/IsraelAraujo70/anabasis)
 
-Automated formal verification CLI & built-in Rust TLA+ model checker (`everystate`, `#![forbid(unsafe_code)]`) that extracts NestJS/Prisma TypeScript slices, maps counterexamples to `file:line:col`, and runs **6.2x faster** than Java TLC in production CI.
+Declarative, language-agnostic black-box verification, model-guided concurrency fuzzing (`explore` with auto-shrinking), and in-process TLA+ trace conformance harness in safe Rust (`v2.2.1`, `#![forbid(unsafe_code)]`, zero-JVM `anabasis-everystate`, npm + GitHub Action). Includes a built-in HTTP chaos proxy & virtual clock, formal mutation scoring (`mutant-suite`), SHA-256 Proof-Carrying PR Bundles (`pr-proof`), dual-track offline HTML/MD replays, and a native 12-tool MCP server + repo-aware agent `setup`.
 
-`Rust` `TLA+` `TypeScript` `Formal Verification`
+`Rust` `TLA+` `Fuzzing` `Chaos Testing` `MCP` `Formal Verification`
 
 ### [computer-use-linux (Fork)](https://github.com/IsraelAraujo70/computer-use-linux)
 
